@@ -17,6 +17,7 @@
     "@ui5/webcomponents-fiori": "2.15.1",
     "@ui5/webcomponents-icons": "2.15.1",
     "@ui5/webcomponents-react": "^2.15.3",
+    "@ui5/webcomponents-react-charts": "^2.15.3",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },
